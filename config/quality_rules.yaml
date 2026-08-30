@@ -1,0 +1,42 @@
+# Rules enforced by the Fact Checker and by the script consistency check
+# (studio.script_writer.consistency_check). Keep these declarative so the
+# checklist can grow without changing code.
+
+writing_rules:
+  - no_unsupported_statistics
+  - no_sensationalism
+  - no_political_bias
+  - no_unnecessary_opinions
+  - differentiate_facts_from_interpretations
+  - explain_uncertainty_honestly
+  - always_cite_sources
+  - never_fabricate_information
+  - no_unexplained_jargon
+  - no_unexplained_abbreviations
+
+consistency_checklist:
+  - strong_opening_hook
+  - logical_flow
+  - no_unexplained_jargon
+  - every_major_claim_has_evidence
+  - balanced_perspective
+  - simple_language
+  - smooth_transitions
+  - strong_ending
+  - visual_opportunities_identified
+  - thumbnail_opportunities_identified
+
+narrative_questions:
+  # Every documentary structure should be able to answer these.
+  - "Why?"
+  - "How?"
+  - "Who benefits?"
+  - "Who loses?"
+  - "What happens next?"
+  - "Why should viewers care?"
+
+confidence_levels:
+  - high
+  - medium
+  - low
+  - unverified

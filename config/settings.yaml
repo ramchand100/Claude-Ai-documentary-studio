@@ -1,0 +1,51 @@
+# Global settings for the Pakistani Documentary AI Studio.
+# Keep configuration separate from code so behavior can be tuned without
+# touching any module's logic.
+
+llm:
+  provider: anthropic
+  model: claude-sonnet-4-5
+  research_model: claude-sonnet-4-5
+  max_tokens: 4096
+  temperature: 0.7
+  json_temperature: 0.2   # lower temperature when strict JSON output is required
+
+language:
+  primary: urdu-english-mix
+  tone: "intelligent friend explaining something over chai"
+  register: conversational
+  forbid_formal_urdu: true
+  forbid_excessive_english: true
+
+audience:
+  segments:
+    - students
+    - shopkeepers
+    - office workers
+    - small business owners
+    - housewives
+    - drivers
+    - farmers
+  assumed_knowledge: none
+
+research:
+  trusted_source_types:
+    - government_publication
+    - sbp                # State Bank of Pakistan
+    - pbs                # Pakistan Bureau of Statistics
+    - official_report
+    - annual_report
+    - academic_research
+    - international_organization
+    - reputable_news
+  minimum_sources_per_claim: 1
+  minimum_independent_sources_per_topic: 3
+  require_citation_for_every_claim: true
+  flag_single_source_claims: true
+
+knowledge_base:
+  storage_dir: data/knowledge_base
+  reuse_before_regenerate: true
+
+paths:
+  prompts_dir: prompts
